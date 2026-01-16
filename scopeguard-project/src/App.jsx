@@ -1,19 +1,19 @@
-import ScopeGuardHero from './components/ScopeGuardHero'
-import ScopeGuardKillers from './components/ScopeGuardKillers'
-import ScopeGuardSimulator from './components/ScopeGuardSimulator'
-import ScopeGuardDependency from './components/ScopeGuardDependency'
-import ScopeGuardDecisions from './components/ScopeGuardDecisions'
-import ScopeGuardVision from './components/ScopeGuardVision'
+import ScopeguardHero from './components/ScopeguardHero'
+import ScopeguardKillers from './components/ScopeguardKillers'
+import ScopeguardSimulator from './components/ScopeguardSimulator'
+import ScopeguardDependency from './components/ScopeguardDependency'
+import ScopeguardDecisions from './components/ScopeguardDecisions'
+import ScopeguardVision from './components/ScopeguardVision'
 
 function App() {
   return (
     <div className="w-full bg-slate-900">
-      <ScopeGuardHero />
-      <ScopeGuardKillers />
-      <ScopeGuardSimulator />
-      <ScopeGuardDependency />
-      <ScopeGuardDecisions/>
-      <ScopeGuardVision />
+      <ScopeguardHero />
+      <ScopeguardKillers />
+      <ScopeguardSimulator />
+      <ScopeguardDependency />
+      <ScopeguardDecisions/>
+      <ScopeguardVision />
     </div>
   )
 }
